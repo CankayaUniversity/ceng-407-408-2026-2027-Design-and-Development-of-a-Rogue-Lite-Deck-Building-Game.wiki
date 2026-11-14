@@ -228,6 +228,8 @@ The core design rationale is rooted in psychological and structural symbolism. B
 
 
 ### 10.3. Implications for Implementation
+Insights drawn from existing literature directly shape the project’s structure. To manage the complexity encompassing decks for three distinct characters, a wide array of functional cards and enemy statistics themed around negative personality traits, the implementation adopts a data driven approach within the unity engine. We do not rely solely on theoretical models to maintain game balance and variety; instead, we employ Agile and Lean methodologies [36] to iteratively test card synergies, slot limitations and character resilience. By tracking which cards are selected most frequently and which health bars are depleted the fastest, we continuously update and rebalance the game throughout the development process [37].
+
 
 
 ## 11. References
