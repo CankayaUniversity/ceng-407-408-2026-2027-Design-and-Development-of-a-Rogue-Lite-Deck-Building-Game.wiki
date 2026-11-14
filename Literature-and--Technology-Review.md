@@ -22,12 +22,19 @@ The Primary objective of this project is to develop a card-based strategy game f
 ## 1. Introduction
 
 ### 1.1 Overview of the Literature Review
+A literature review is a systematic review of prior research, theories, and approaches in some academic field. This allows for the formation of a theoretical framework, the determination of research gaps, and evaluation of methodologies that could improve future research and development. This section discusses aims, scope and structure of the literature review.
 
 ### 1.2 Purpose of the Literature Review
+The present literature review aims to analyze current scholarly studies and relevant methodologies on digital game design and development. It is concerned with research on technical implementation, game dynamics, and user experience to find out existing principles and to assess different approaches. This review summarizes prior work to provide a theoretical basis for informed design choices and describes avenues for future research.
 
 ### 1.3 Scope of the Literature Review
+The literature review covers the main theoretical and technical areas related to the creation of digital games. This includes game design principles, player engagement, roguelike and roguelite mechanics, deck-building mechanics, card-based combat, multi-character dynamics, story creation, artificial intelligence, and game development technologies.
+The research also covers current games, approaches to game balancing, and testing and agile and lean development practices. The review does not attempt to cover all aspects of the gaming industry, but concentrates on research and practical approaches relevant to these issues.
 
 ### 1.4 Organization of the Literature Review
+The literature review is organized into thematic categories, so as to allow a coherent and structured analysis of the selected topics. It moves from the basics of game design to particular gameplay frameworks, production approaches, and technology considerations.
+Then, a review of relevant current games and related studies is done to find similarities, differences and limitations. The results are synthesized to link the literature reviewed to the research objectives.
+
 
 ## 2. Theoretical Foundations of Game Design
 In this section of the literature review, the fundamental requirements of game design will be examined, and the approaches used in strategy-based and card-based games will be explored and discussed. The primary focus in this section is on how the work is conducted, how the rules of the game are designed, how strategic decisions are formulated and emerge, and the impact of audiovisual data on the continuity of the game. Furthermore, elements that could contribute to the creation of attack, defense, and utility cards—within the project’s three main categories of mind, body, and spirit—will also be examined.
@@ -105,18 +112,35 @@ In our game, the branching map is planned to show room types and known risks in 
 ## 4. Deck-Building and Card-Based Combat Systems
 
 ### 4.1. Overview of Deck-Building and Card-Based Combat Systems
+Players can build strategies by choosing, combining and improving cards in deck-building and card-based combat systems. Their strategic depth comes from the resource constraints, the progression mechanics and the interaction of cards. Adams and Dormans [6] describe meaningful gameplay as emerging from the relationships between linked game mechanics.
+The proposed game combines deck-building with automated combat, emphasizing the collaboration between Soul, Body, and Mind, as well as the application of functional cards and defensive tactics.
 
 ### 4.2. Fundamentals of Deck-Building Games
+In deck-building games, players build up and customize their deck as the game goes on. 
+Instead of using fixed abilities, players develop strategies by acquiring, removing, or upgrading cards.
+Dominion and Slay the Spire provide examples of games in which players develop their decks as play progresses [20], [19]. These examples illustrate how selecting cards shapes the options available in later encounters or turns. 
+In the proposed game, cards are divided into three categories: Attack, Defense and Functional. Functional cards provide strategic control and attack cards operate automatically through combat slots. Tarot cards offer extra passive effects and progression.
 
 ### 4.3. Card Synergies and Strategic Decision-Making
+Card synergy occurs when multiple cards interact with each other to do things that are more beneficial or powerful than they would be individually. Such interactions foster strategic planning and experimentation. Salen and Zimmerman (2003) highlight the fact that complex and meaningful gameplay experiences can arise from the interactions of the rules of the game [18].  
+The functional cards in the proposed game can be used to improve defense, change battle conditions or improve automatic attacks. For instance, the Evil Eye and Hex card ideas being worked on right now deal with how stacking status effects interact with bonus damage. The aim of these combinations is to reward strategic choices while also discouraging the use of a single dominant strategy.
 
 ### 4.4. Resource Management and Card Economy
+Resource management is the allocation of finite resources to meet a particular task. According to Adams and Dormans (2012), these resources can be health, fighting ability, cards available and actions in a card-based game [6]. The proposed game requires players to choose which abilities to keep in the shared attack, defense and functional slots.
+Function cards are different from attack and defense cards. They operate on a draw and discard system. They also have individual health bars for body, mind and soul. If any character loses all their health, the game ends. These mechanics encourage players to keep a balance of optimizing offensive efficiency, defensive preparation, and resource availability. 
 
 ### 4.5. Card Upgrading, Duplication and Progression
+As the game progresses, players can upgrade and duplicate cards to improve their strategies. Progression systems give players more abilities and allow for the creation of many builds.
+The main attack and defense cards in the proposed game are upgradeable. When a card is cloned, the properties of the master card are copied over to the copies. Upgrading a master card does not affect any copies already produced.
+Upgrades to attacks may affect damage, attack speed, damage type or elemental properties. Also, a proposed Legendary effect could make duplicates that don’t take up combat slots. These mechanics reward strategic choices like whether to upgrade existing cards or make more copies of them. During development, their interactions and numerical constraints will need to be balanced.
 
 ### 4.6. Card-Based Combat and Slot Automation
+In typical card-based combat, players generally take turns striking with their hands. The proposed game is a slot-based mechanism in which equipped attack cards automatically take actions. Players primarily play operational and defensive cards to control combat, improve attacking power, and protect their characters.
+Combat proceeds automatically and the speed of attacks determines how many attacks are performed each round. If the player requests a break, the current turn is finished and the game goes into a preparation phase. The method is designed to reduce redundancy, while still giving the player plenty of agency. Hunicke et al. (2004) claim that it is important to evaluate gameplay systems in terms of the link between game mechanics and player experience [2].
 
 ### 4.7. Balancing Card-Based Games
+Game balancing means to keep a large variety of strategies to be a viable choice, while making sure the game is not too easy or too difficult. In card systems, the strength of single cards, relationships between cards, resource availability and progression effects have to be taken into account. Automated testing and optimization can be effective in reaching equilibrium in card-based autobattlers (Budijono et al., 2022) [21].
+The proposed game is balanced by the effectiveness of function cards, the number of attacks, the ability to defend, the limitations of shared slots and the durability of the characters. We will use playtesting and iterative changes to find overpowered combinations, bad cards and unbalanced battles. The aim is to preserve strategic diversity, while keeping the automated combat fun, understandable and challenging.
 
 ## 5. Multi-Character and Cooperative Mechanics
 
