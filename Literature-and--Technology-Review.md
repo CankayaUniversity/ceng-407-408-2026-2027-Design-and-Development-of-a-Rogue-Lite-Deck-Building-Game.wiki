@@ -145,20 +145,45 @@ The proposed game is balanced by the effectiveness of function cards, the number
 ## 5. Multi-Character and Cooperative Mechanics
 
 ### 5.1. Single-Player Character Control and Role Specialization
+Single-player deck-building games can refine their strategy decisions on one character and a specific deck of cards. Slay the Spire is an example of such a structure, providing character-specific card sets that facilitate different strategies [19]. Controlling multiple characters brings some other design issues to consider . For example, how to divide responsibilities, how to coordinate abilities, and how much information the player has to track .
+Role specialization describes how characters contribute to different gameplay functions such as dealing damage, providing protection, or supporting other characters. These roles may be pre-defined, or emergent according to the abilities and resources chosen during play. Flexible roles allow the player to adjust each character's contribution as circumstances change.
+The starting point for cooperation as a design problem is research on collaborative games [2]. But cooperation among multiple players and coordination among characters controlled by the same player call for different kinds of interaction. In a single-player system, coordination is a function of the player's management of complementary skills and conflicting priorities. This perspective is applied in the proposed project through flexible character roles, and their efficacy will be tested through playtesting.
+
 
 ### 5.2. Shared Resources and Combat Slots
+Shared resources connect decisions across characters. Allocating a common resource to one character can affect the options available to the others, creating a need to consider the group as a whole. Shared resources should be distinguished from character-specific attributes: a system may combine collectively managed resources with separate health values and individual abilities.
+The combat slots restrict the abilities that can be used simultaneously. These restrictions make the player think about available options and how different skills fit into the overall strategy. Offensive, defensive and supportive functions may generate competing demands on the available capacity.
+The link between shared resources and limited slots needs to be carefully balanced. Restrictions should provide understandable trade-offs and the interface should clearly communicate resource availability, active abilities, and placement rules. In the proposed project, we build on these mechanisms to coordinate decisions between multiple characters.
+
 
 ### 5.3. Character Interdependence and Synergy
+The MDA framework distinguishes mechanics, dynamics, and aesthetics: the implemented rules and components, the behaviour that emerges during play, and the intended player experiences [22]. This framework provides a useful structure for examining how individual character abilities contribute to broader patterns of interaction.
+Character interdependence occurs when the actions or status of one character affect the choices of other characters. Synergy happens when abilities work well together and give benefits when used together. Such relationships may be described as protection , allocation of resources or interplay of offensive and supportive actions .
+The design of such relationships requires attention to the usefulness for the individual as well as the collective performance. Every character should have something to offer . The player should be able to know what happens when they combine their abilities . The proposed project explores these relationships via card-based interactions and flexible roles. Playtesting will address if the different combinations offer useful strategic choices, as well as if the effects of those combinations are communicated clearly.
+
 
 ### 5.4. Multi-Character Health and Failure Conditions
+Multi-character health systems combine individual survival states with an overall condition for success or failure. Separate health values allow threats and protective actions to affect characters differently, while a shared failure condition connects those individual states to the outcome of the encounter or play session.
+This structure produces decisions on protection, recovery and allocation of defensive resources. The player has to weigh the condition of each character against the needs of the group. Thus, clear feedback is needed to communicate incoming threats, remaining health and effects of protective abilities.
+The proposed project uses individual character health values associated with a common failure condition. All abilities that change damage, recovery, or failure must have consistent rules. The evaluation will assess if these interactions work properly within game states and if players understand how the survival of certain characters affects the outcome.
+
 
 ## 6. Narrative Design and Symbolism in Games
 
 ### 6.1. Narrative Design and Gameplay Integration
+The story of the game is focused on the main character’s identity crisis. In his inner world he thinks his Body, Soul and Mind are separated from each other and this situation disturbs him. To overcome this state he tries to fight back with his regrets and negative personality traits by defeating them in his dream. Every night while he sleeps shattered pieces of his identity try to be one once again. The separation is the reason the player controls the three characters while fighting.
+The lose condition is also connected with that idea. Using every character actively and keeping them alive is a must because defeating the enemies is not the theme, The main theme is defeating them with teamwork and overcoming the separation. Shared resources and distributing the damage are the mechanics that support this theme. In game design, a strongly established relationship between player actions, game rules, and narrative elements ensures a meaningful gaming experience.[18]
+Bosses and enemies are supported by the main theme and give better play experience. Defeating them with the team work and adaptation is the core part of the main characters’ journey of attaining inner peace. These paths also add strategic depth to the game and give the player better gameplay experience.[23] The depth incorporated into the game plays a significant role in the design of these paths.
+
 
 ### 6.2. Symbolic Character Design through Mind, Body and Soul
+Mind, Body and Soul each of the characters in our game represents the three parts of a person which separated because of an identity crisis. The central theme of the game is defeating bosses which are designed based on negative personality traits, and through that journey to become one once again. There are subtexts like working in harmony to achieve victory, adapt to the enemy to maximize win possibility etc. Each of the characters have their own health bars, decks, tarots and specialized cards that change with which deck they are in and which character they belong to. This design supports working together and becoming one once again themes.
+
 
 ### 6.3. Tarot Symbolism in Interactive Media
+Tarot cards are cultural elements that are used in various games in the industry. Real life meaning of the tarots and images gives mechanics to our game design. Tarot cards give a useful connection to the theme and mechanics also give play space to the player.Balatro is the reference game for using tarot efficiently. In Balatro tarot cards are used to manipulate the deck.[24] The player prepares his deck out of fight and also in the fight with tarot cards. It gives the player better control over the deck.
+In our game tarot cards are not directly used to deck organization. We mostly used tarot cards as permanent selectable upgrades to give the player a sense of development. As the game and enemies scale the player has to keep up with them. To achieve that the players can use tarot cards.  Each of the tarot cards has their own unlock condition. While the game goes the player unlocks tarots and get most likely passive upgrades like damage and defense increases or utility upgrades like getting more slots while equipped with needed tarots. This design supports the connection between Soul, Mind and Body which also support the main theme of the game.
+
 
 ## 7. Artificial Intelligence in Game Development
 
