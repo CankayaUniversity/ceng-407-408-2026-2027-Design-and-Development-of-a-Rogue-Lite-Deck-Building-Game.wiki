@@ -16,6 +16,8 @@
 ---
 
 ## Abstract
+The Primary objective of this project is to develop a card-based strategy game featuring various gameplay paths and themes, in which the player attempts to defeat enemies through their own moves. The game is designed as a single-player roguelite. It features paths representing various negative personality traits, along with tarot cards that facilitate progression between these paths.Overall, the project aims to deliver a high-quality gaming experience by combining an original narrative with well-designed mechanics.
+
 
 ## 1. Introduction
 
@@ -28,22 +30,36 @@
 ### 1.4 Organization of the Literature Review
 
 ## 2. Theoretical Foundations of Game Design
-
+In this section of the literature review, the fundamental requirements of game design will be examined, and the approaches used in strategy-based and card-based games will be explored and discussed. The primary focus in this section is on how the work is conducted, how the rules of the game are designed, how strategic decisions are formulated and emerge, and the impact of audiovisual data on the continuity of the game. Furthermore, elements that could contribute to the creation of attack, defense, and utility cards—within the project’s three main categories of mind, body, and spirit—will also be examined.
 ### 2.1. Game Design Principles
 
 #### 2.1.1. Definition of Game Design
+In game design, the process of conceptualizing and developing the gameplay experience—in which players make strategic decisions within a framework of specific rules—is of great importance. This process involves designing various elements such as decision-making frameworks, rules, objectives, game mechanics, and competitive dynamics [1]. Furthermore, components like audio, animation, and character development are also created during this stage. A successful game cannot be fully created merely by defining actions. The relationships between these actions, the narratives, and the overall coherence of these experiences are of great importance. In strategy-based games like ours, a consistent experience is crucial—not only because it allows players to easily follow the flow of the game, but also because it helps foster a sense of competition.
 
 #### 2.1.2. Core Elements of Game Design
+The components of game design consist of goals, rules, resources, conflict, player actions, feedback, and outcomes.The quality of these features has a significant impact on how players develop their strategies.One way to determine the quality of the game is to examine it as a whole. Maintaining this overall cohesion is one of the most essential qualities a game should possess, as consistency and quality are vital when it comes to successfully completing the narrative. If a game achieves overall integrity, it is, by extension, consistent. Consequently, the individual components of a game exert a profound influence on the game as a whole.
+
 
 #### 2.1.3. Meaningful Play and Meaningful Decision Making
+For a meaningful gaming experience, actions and their consequences must be understandable; furthermore, they need to be integrated into the overall design of the game. In card games, simply providing the player with a large number of options is not enough to ensure meaningful decision-making. These options must branch out in various directions, depending on factors such as potential advantages, outcomes, and drawbacks. A good example of this is the categorization of cards into offensive, defensive, and functional types—where their priority and relative strength shift depending on the specific situation. While individual cards may be powerful on their own, they only create a meaningful and cohesive effect when used together.
+
 
 ### 2.2. Game Mechanics, Dynamics and Aesthetics (MDA Framework)
+MDA is a game design framework developed in 2004, with the acronym standing for "Mechanics, Dynamics, and Aesthetics." It was introduced by Zubek, Hunicke, and LeBlanc. To explain each component in turn: "mechanics" refers to the fundamental rules of a game and the actions that players can perform during gameplay. Dynamics and mechanics emerge from the interaction between the established rules of a game and the observations, experiences, and strategies of the players, ultimately shaping player behavior. Aesthetics, on the other hand, draw upon a more emotional experience. In this context, the emotions players feel during gameplay—such as excitement, fear, satisfaction, tension, or ambition—govern many of the qualitative aspects of the experience [2].
+To consider these three components separately is as much of a mistake as thinking of the parts of the human body in isolation. The MDA model prioritizes user experience and establishes the necessary rules; [2], [3]. However, these rules are merely like a skeleton. For them to truly take shape—to be "fleshed out"—the role of player behavior and the impact of player experiences become critically important. Engaging with the interplay of soul, body, and mind requires dynamics, mechanics, and aesthetics. Furthermore, these themes can be used to add depth to the cards and to ensure a cohesive integration of mechanics, dynamics, and aesthetics.Games are built upon pleasures or vulnerabilities. Since people derive more enjoyment from things that are less than perfect, a well-designed algorithm—along with a comprehensive MDA (Mechanics, Dynamics, Aesthetics) framework—makes success inevitable. While these are not the only factors, they carry significant weight.
+
 
 ### 2.3. Player Experience and Engagement
+It is the precise term for the transformation of every impact a player encounters during gameplay into an overall experience. This encompasses a wide range of effects—most notably the "player experience"—and includes various emotions such as enjoyment, motivation, or fear, as well as the actions that stem from these feelings, such as taking responsibility for the consequences of one's decisions or experiencing a sense of success or failure. These elements are supported within the game by both internal and external factors. External factors consist of aspects that developers can influence or alter, whereas internal factors focus on emotions—which can vary significantly, even within the same individual player. Concepts such as flow theory, the GameFlow model, and player agency offer different perspectives on the player experience, each advocating for its own distinct approach [4]. Flow theory posits that the level of challenge should be well-matched to the player’s skill; the GameFlow model follows a very similar logic. Player agency, on the other hand, refers to a player’s ability to perceive the meaningful consequences of their decisions. If a player cannot grasp that they have made a significant choice, they may end up feeling overwhelmed by the game's mechanics and dynamics. Beyond these, one of the most valuable factors is replayability. It is important to carefully design the game so that variations in the number of cards, shifts in their meanings, and changes in their sequences result in different outcomes.
+
 
 ### 2.4. Game Balance and Difficulty Design
+In games, the intention is not to explain everything to the player or to fully satisfy their curiosity right way. Instead, the goal is to keep the player’s curiosity alive as they progress gradually. Game mechanics are refined through in-game testing, and maintaining game balance is of great importance.
+
 
 ### 2.5. Combat Readability and Player Feedback
+The player should be able to perceive a coherent narrative by synthesizing the core elements within the game. Visuals, sound, effects, and cards help the player gain a better understanding of the story. It also important for the player to be able to provide feedback, as this serves as evidence that the game is comprehensive.
+
 
 ## 3. Roguelike and Roguelite Game Design
 
