@@ -64,18 +64,43 @@ The player should be able to perceive a coherent narrative by synthesizing the c
 ## 3. Roguelike and Roguelite Game Design
 
 ### 3.1. Historical Development of Roguelike and Roguelite Games
+The term "roguelike" comes from the 1980 game Rogue. It has randomly generated dungeons, turn-based movement and permadeath, which means the game is lost when the character dies. The most widely used definition of the genre, the Berlin Interpretation, lists random environment generation, permadeath, turn-based gameplay, movement on a grid,non-modal play, where every action is available in the same mode, complexity, resource management, hack’n’slash, and exploration [5].
+The classic roguelikes are the free, text-based games that followed Rogue. The Berlin Interpretation names five of them as the canon of the genre: Rogue, NetHack, Angband, ADOM and Crawl [6]. NetHack (1987), the successor of Hack (1982), is a good example of the genre’s “complexity” factor, where items and monsters interact in many ways [5]. ADOM (1994) has a main story about stopping the forces of Chaos and many quests [7].
+After 2008, a wave of independent games made the genre popular again [8]. Some of these games have also won major awards: Hades (2020) won “Best Independent Game”  and “Best Action Game” at The Game Awards 2020, an annual ceremony for the video game industry [9].
+
 
 ### 3.2. Roguelike vs. Roguelite
+Roguelite games take only some features of roguelikes, mainly randomness and permadeath, and use them in other kinds of games such as platformers, action games or card games [8]. The genre grew with independent games after 2008, such as Spelunky (2008), FTL (2012) and Rogue Legacy (2013) [8]. Today, the most common way to tell a roguelite from a roguelike is meta-progression: in a roguelite, something stays after a run ends, such as unlocked items or permanent upgrades [10]. Hades (2020) goes even further: each death also moves the story forward [11]. Our game is a roguelite: it does not follow most of the Berlin factors (for example, there is no grid and the player controls three characters), and some progress, such as unlocked Tarot cards and defeated bosses, stays between runs.
+
 
 ### 3.3. Procedural Content Generation
+Procedural content generation (PCG) is “the algorithmic creation of game content with limited or indirect user input” [12]. PCG can be used to create many kinds of content, such as levels and maps, items, or the type and placement of enemies, as in Diablo [12]. This way, each new game can feel different from the previous one. PCG is used for several reasons: it reduces production cost and time, increases replayability and makes it possible to create content that adapts to the player [12]. We will use PCG in several places in our game: A thematic path is randomly chosen from the thematic paths that have not been defeated yet, a branching map is generated for each path, and the reward options change from run to run.
+
 
 ### 3.4. Run-Based Progression Systems
+In run-based games, progression happens on two layers: in-run progression and meta-progression. In-run progression is the growth the player gains during a single run, such as new cards or upgrades, and it is lost when the run ends. Meta-progression is the progress that stays after a run ends, such as unlocked cards or permanent upgrades, and carries over to the next runs [10]. 
+Meta-progression gives the player a reason to start a new run even after losing. It can take different forms: permanent upgrades that make the next run easier, as in Rogue Legacy; new options added to the pool, such as new cards in Slay the Spire; and story progress, as in Hades [11]. 
+In our game, in-run progression comes from the cards and upgrades the player gains during a run. Meta-progression comes from Tarot cards unlocked through quests and Body cards unlocked for later runs. Defeating the boss at the end of a path also removes that path from the pool and moves the story forward.
+
 
 ### 3.5. Permadeath and Failure Mechanics
+Permanent death (permadeath) is a defining feature of the roguelike genre. In a roguelike, when a player dies, they are sent back to the beginning of the game, and since save files are deleted the moment they are loaded, a lost game cannot be recovered [5]. Because the environment is randomly generated every time, starting over does not mean repeating the same content [5].
+Jesper Juul calls this the paradox of failure: people generally avoid failure, yet they willingly play games in which they fail again and again [13]. He describes games as “the art of failure”, because they let players fail, try again and learn from it [13]. Failure also makes players rethink their strategy, and players like a game more when they see themselves, not the game, as responsible for their failure [14].
+Jesper Juul also describes four types of punishment for failure: losing health, losing a life or retry, game over, and setback, which means replaying part of the game or losing abilities [14]. Permadeath combines game over with a large setback, as everything gained during a run is lost. Roguelite games soften this setback through meta-progression, since some unlocks stay for the next runs (see Section 3.4).
+In our game, failure is built around three separate health bars, one each for the Soul, the Body and the Mind. If any one of these bars reaches zero, the run is lost. There is no revival, and the player cannot continue with the other two characters. The separate bars represent the fragmented state of the main character, while the shared loss condition reminds the player that the Soul, the Body and the Mind are parts of a single person, and losing any of them is not acceptable. When a run is lost, the player returns to the preparation phase. However, bosses that were already defeated stay defeated.
+
 
 ### 3.6. Replayability and Player Motivation
+Roguelike games are built around short runs that are played again and again, so replayability is one of their most important features. Smith notes that replayability is the most common reason given for using procedural generation, but that it is too broad to explain its role on its own [15]. Random content makes each run different, but the player also needs a reason to care about each new attempt.
+According to self-determination theory, the appeal of video games largely comes from how well they meet three basic needs: competence, autonomy and relatedness [16]. In roguelikes, competence grows as players learn from their failed runs, because defeat makes them rethink their strategy [14]. Raph Koster even describes fun itself as the process of learning patterns [17]. Autonomy comes from the choices players make during preparation, on the map and when picking rewards. Relatedness plays a smaller role here, since our game is single-player. 
+In our game, each run is assigned a random path, which changes the gameplay. Since the Mind starts each run with an empty deck, its build is different in every run. The story also moves forward with each playthrough, which gives the player a long-term goal beyond a single run.
+
 
 ### 3.7. Risk-Reward Systems
+A risk-reward system asks the player to choose between a safe option and a riskier one that may give a greater reward. Salen and Zimmerman call this meaningful play: a decision is meaningful when the player can see the connection between their action and its outcome, and when that outcome affects the rest of the game [18]. So a risk is only interesting if the player can see it before deciding.
+In roguelike and roguelite games, risk-reward choices are often built into the map and the encounters. In Slay the Spire, for example, players can choose to fight elite enemies, which are more dangerous than normal enemies but give better rewards [19]. Since health carries over between fights and death ends the run, each of these choices affects the rest of the run. 
+In our game, the branching map is planned to show room types and known risks in advance, so the player can make informed decisions. The three separate health bars add another layer: spending a character’s health may help the team, but it also brings the whole run closer to defeat. Therefore, with every risky choice, the player must also decide which part of the main character can afford that risk.
+
 
 ## 4. Deck-Building and Card-Based Combat Systems
 
@@ -114,16 +139,33 @@ The player should be able to perceive a coherent narrative by synthesizing the c
 ## 7. Artificial Intelligence in Game Development
 
 ### 7.1. Game AI Fundamentals
+AI is used in games in many ways. Yannakakis and Togelius group these uses into three areas: AI that plays games, AI that generates content, and AI that models players [25]. Here we focus on the first area, and mostly on how enemies behave. Content generation was already discussed in Section 3.3.
+The goals of game AI also tend to differ from those of AI research. Researchers often want agents that play as well as possible, whereas a game mostly needs opponents that are fun to face. Yannakakis and Togelius describe this as the difference between playing to win and playing for experience [12]. An enemy that always picks the best move is hard to beat, but that alone does not make it enjoyable to play against. Millington describes game AI as a combination of movement, decision making and strategy, though not every game needs all three [26].
+For our game, enemy AI comes down almost entirely to decision making, since enemies do not move around a world and there is no strategy layer. What matters is which move an enemy chooses on its turn and how clearly the player can see that choice. Under the current plan, every enemy displays its next move as an intent before the player acts, so the player always knows what threat they are planning against.
+
 
 ### 7.2. Enemy Behavior Modelling
+Enemy behavior modeling covers what an enemy is able to do and how it chooses between those options. Enemies in card games usually have only a few moves, such as attacking, defending or applying a special effect, so much of the design depends on how much the player is told about them. In Slay the Spire, every enemy shows its intent for the next turn, and the player plans the turn around it [19].
+
 
 ### 7.3. Finite State Machines and Behavior Trees
+A finite state machine (FSM) is one of the most common ways to control behavior in games. A character is in exactly one state at any time, such as idle or attacking, and moves to another state when something happens. FSMs are simple and easy to debug, but they get hard to manage when the number of states and transitions grows [26]. Behavior trees became popular in the game industry after Halo 2 as a way to handle this problem [27]. They arrange behaviors in a tree, which makes them easier to reuse and extend.
+FSMs suit our game well. A boss’s phases can be treated as states, and an enemy can go from preparing to attacking, or to cancel if the player breaks its preparation. The game flow itself is also a state machine: our game state diagram moves between states such as preparation, map, combat and run end. We do not think behavior trees are needed, because our enemies choose one move per turn from a short list. Behavior trees are more useful when characters move around and react to many things in real time.
+
 
 ### 7.4. Rule-Based Decision Systems
+A rule-based system makes decisions with simple “if this, then do that” rules, for example “if the player’s health is low, attack”. Designers write these rules, so the behavior is easy to predict, test and balance [26]. The downside is that an enemy that only follows rules does the same thing every time it is in the same situation. Adding some randomness on top of the rules is one way to avoid this.
+We plan to build our enemy AI this way with rules to keep enemies fair and readable and random so that fights change from one encounter to the next. Rules first remove the moves the enemy cannot use right now, based on its phase, cooldowns, available targets and the path counter. The enemy then picks one of the remaining moves with a weighted random choice. Extra rules stop a heavy attack from being chosen again and again, and if there is no valid target, the move is simply wasted. 
+
 
 ### 7.5. Adaptive Difficulty and AI Balancing
+Adaptive difficulty, or dynamic difficulty adjustment (DDA), means the game changes its difficulty while the player is playing: it gets easier if the player keeps losing and harder if the player does too well. The aim is to keep the game from being too easy or too hard [28]. A well-known example is the AI Director in Left 4 Dead, which changes the pacing based on how intense the game is for the player [12].
+We do not currently plan adaptive difficulty for our game. In a roguelite, the player should feel that a win or a loss was their own result, and Juul found that players like a game more when they see themselves as responsible for their failure [14]. A game that secretly makes itself easier or harder weakens this feeling. Instead, we plan to balance the game through testing, for example by checking how often runs are completed and which health bar ends runs most often. If one bar ends runs much more often than the others, the three characters are not balanced.
+
 
 ### 7.6. AI Techniques Relevant to the Proposed Game
+Our game does not need complex AI. Enemy moves are chosen with rules and weighted randomness (Section 7.4) and shown to the player as intents (Section 7.2), while boss phases, enemy preparation and the turn flow can be handled with finite state machines (Section 7.3). For us, enemies that are readable and fair matter more than enemies that are smart. If the randomness uses a seed, the same fight can also be recreated, which helps when restarting after a crash and when fixing bugs. Machine learning methods are widely used in game AI research [25], but we do not need them because our enemies choose from a small set of moves.
+
 
 ## 8. Game Development Technologies and Tools
 
