@@ -128,29 +128,64 @@ The player should be able to perceive a coherent narrative by synthesizing the c
 ## 8. Game Development Technologies and Tools
 
 ### 8.1. Game Engine Selection
+Game engines provide the tools required to develop digital games, rendering, scripting, animation, and user interface management [29]. Unity is suitable for projects that require multiple interconnected gameplay systems. In our game, Unity will be used to implement card mechanics, health indicators for mind, body and soul, the combat system and user interface interactions. The engine’s component based architecture allows for the efficient organization and management of these systems [30].
+
 
 ### 8.2. Data Driven Game Design
+Data driven game design involves managing gameplay related information separately from the code that governs game mechanics. This approach encourages fixing errors in a modular fashion-adressing specific parts rather than dismantling the entire system [31]. Replacing an entire system is difficult; especially when it has been designed a group, the fact that each member has distinct roles and skill sets makes debugging a laborious process. For this reason, employing this method-particularly in card games-is also advantageous in terms of time efficiency.
+
 
 ### 8.3. Game State Management and Save Systems
+Game state management involves tracking the current phase and status of the game, including character attributes, combat progression, and player decisions.  A clear structure helps ensure that transitions between different sections and stages occur correctly and that the various game systems function in harmony [29].
+In our game, the system will manage setup, map exploration, combat, rewards and the completion of a run. It will also track separate health bars for mind, body and  soul ; losing any one of these results in the player’s defeat. Additionally, temporary progress such as items or status gained during a single run will be distinguished from permanent progress, such as defeated bosses and unlocked content.
+
 
 ### 8.4. Testing and Performance Optimization
+The tests will focus on card interactions, automated attacks, enemy decision making, health management and transitions between different stages of the game. Playtesting will help identify mechanics that behave unexpectedly. Performance analysis will also assist in detecting technical issues and ensuring that the game runs smoothly as its systems become more complex [32].
+
 
 ## 9. Review of Existing Games and Related Work
 
 ### 9.1. Slay the Spire
+Slay the Spire is a Rogue lite deck building game which is the same as our design. In the Slay the Spire player controls a pre-game picked character and every character has its own deck. Each of those characters have distinct card sets. Different cards give space to play different play styles [33].
+The main progression is defeating initial enemies and opening the game map. The game map has various rooms such as Loot room, enemy room, treasure room, merchant room and mini boss rooms. Each room has its own use. The merchant sells items and cards and treasure rooms give items. Likewise every enemy room or mini-boss room gives rewards when defeated such as new cards to add into the deck, potions and gold. The player goes through those rooms until the main boss of that map. If the player defeats the boss that map is cleared and a new map and new main boss appears.
+Combat is turn-based. Enemy's next attack or utility shown to player and player design his play style from that information. To take actions the player uses cards. There are types of cards like Attack, defense and utility each of them have their own use. Mana is the main resource of the player to attack or defend. controlling it through fight is main mechanic
+
 
 ### 9.2. Balatro
+Balatro is a Rogue-Lite Deck building game. Balatro uses classic poker logic. The player has a normal 52 card deck and randomly draws cards to play hands. Every poker hand exists in the game and has its own multipliers. The value of the cards adds to that calculation and the final score appears. The main loop of the game is facing the blinds(bosses) and defeating them by getting a higher score than their value. When a blind defeated shop appears and the player can buy jokers, tarot cards, spectral cards or planet cards [34].
+Jokers are core game mechanics of the game. gives upgrades to hands, gives extra points etc. almost every mechanic in game based on jokers. Jokers can be bought from shops. Directly from shops or from packages. The player uses Spectral cards to manipulate jokers. They can duplicate, delete or create jokers. Spectrals are also the only way to get legendary jokers initially [34].
+Tarot cards are one of the most important parts of the game. The player can organize his deck with tarot cards, can give buffs to deck cards, can delete cards, can create cards and also change cards. A deck consisting only of the kings is possible in Balatro [34].
+Ante’s are stages which has blinds. Every ante has three blinds. When boss blind is defeated ante increases. Eighth ante is the last ante of the game. If the player defeats the eighth ante that run is considered as a win. After winning, the player can keep playing in endless mode with his current build. There is no real ending in the game after eighth ante [34].
+
 
 ### 9.3. Lootbound
+Lootbound is a Rogue-like turn-based inventory management game. The player goes through a similar map as Slay the Spire but after every enemy room instead of cards the player gets items. Every item has its own grid-like shape and the player tries to fit it inside his inventory [35].
+The main character of the game can get companions while going through the map. Those companions help the player in combat. Companions are non-controllable. Only uses skills if their condition of play is triggered.
+The main loop of the game is also similar to Slay the Spire clear map, at the end of it face the boss. If you win against the boss, go to a new map. Get better items to scale until the last boss.
+
 
 ### 9.4. Comparative Analysis of Existing Game Mechanics
+Games that stated above are reference games of our game. Balatro and Slay the Spire are the same genre games as our game. Lootbound’s genre is a little bit off but some of the mechanics are similar.
+References Card-based combat, character-specific card sets and route-based progression are from Slay the Spire [33]. The proposed project extends these general principles and examines the coordination of multiple characters, and the combination of automated actions with strategic input from the player.
+Balatro provides a reference for build development through interactions between cards and modifiers [34]. Its relevance to the project concerns the design of complementary effects and opportunities to improve a strategy during a run. The proposed project applies this principle to interactions between character-specific decks and abilities.
+Lootbound is a reference for party development and decision making under bounded capacity [35]. Its inventory system is a good example of how placement restrictions can affect a build. It also has a companion system enabling a comparison between the contributions of direct control and automated behavior to a party-based experience.
+Collectively, these examples illustrate design considerations in terms of progression, resource allocation, character coordination, and clear interaction of effects. They inform the development of the proposed project and the suitability of the chosen mechanics will be assessed through prototyping and playtesting.
+
 
 ## 10. Synthesis and Relevance to the Proposed Project
 
 ### 10.1. Literature Findings and Project Requirements
+A literature review covering game design principles, roguelite mechanics, deck building systems, and multi character dynamics provides the foundational theoretical and practical basis for the proposed project. Insights drawn from traditional roguelite games (such as Slay the Spire [33], Balatro [34]) indicate that replayability, depth and player engagement are largely contingent upon risk reward loops and structures that facilitate meaningful decision making [18]. Additionally, the MDA(mechanics, dynamics, aesthetics) framework highlights that compelling player experiences emerge from the consistent integration of underlying rules and player behaviors [2].
+Based on these literature findings, the project requirements have been defined as follows:  The project presents a multi faceted management system built upon three interconnected entities (soul, body, mind ) which establish interdependent health pools and specialized card decks. Unlike most turn-based card games, it employs an automated mechanism where attack and defense cards are processed continuously, necessitating careful planning and the management of functional cards. Additionally, the integration of religious beliefs and superstitions directly influences the game’s structure. 
+
 
 ### 10.2. Design Rationale and Research Opportunities
+Transforming traditional genres into a new structure offers unique design choices and research opportunities. While games like Slay the spire focus on a single character, turn based experience and Balatro centers on score multipliers through traditional deck manipulation, our project employs a hybrid system: the simultaneous management of multiple characters combined with slot based auto battling.
+The core design rationale is rooted in psychological and structural symbolism. By examining the protagonist through three distinct components the game mechanics reflect an internal identity crisis, where the loss of any single component leads to failure. This design creates a compelling risk reward dynamic regarding resource allocation and damage distribution. Additionally, the use of Tarot cards for persistent passive upgrades, alongside functional cards, provides an alternative to conventional deck  building mechanics. This approach offers a clear opportunity to investigate how player actions within semi automated combat structures influence cognitive load and strategic depth [18].
+
 
 ### 10.3. Implications for Implementation
+
 
 ## 11. References
