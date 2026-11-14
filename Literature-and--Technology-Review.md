@@ -258,39 +258,75 @@ Insights drawn from existing literature directly shape the project’s structure
 
 ## 11. References
 [1] T. Fullerton, Game Design WorkShop: A PlayCentric Approach to Creating Innovative Games, 3rd ed. Boca Raton, FL, USA: CRC Press 2014.
+
 [2] R. Hunicke, M. LeBlanc, and R. Zubek, “MDA: A formal approach to game design and game research,” in Proc. AAAI Workshop Challenges Game AI, 2004.[Online]. Available: https://www.cs.northwestern.edu/~hunicke/MDA.pdf
+
 [3] A. P. Lopes and B. S. da Silva, Redefining the MDA Framework-The Pursuit of a Game Design Ontology, "Information, vol. 12, no. 10, Art. no. 395, 2021.
+
 [4] P.Sweetser and P.Wyeth, "GameFlow: A model for evaluating player enjoyment in games, "Computers in Entertainment, vol. 3, no. 3, p. 3, Jul.2005, doi: 101145/1077246.1077253.
+
 [5] International Roguelike Development Conference, Berlin, 2008. Jeff Lait Sep. 16, 2008  [Online]. Available: https://www.roguebasin.com/index.php/Berlin_Interpretation 
+
 [6] E. Adams and J. Dormans, Game Mechanics: Advenced Game Design. New Riders, 2012.
+
 [7] T. Biskup, Ancient Domains of Mystery [Video game], 1994. [Online]. Available: https://www.adom.de/
+
 [8] L. Doucet, “On Procedural Death Labyrinths,” Game Developer, Dec. 3, 2013. [Online]. Available:  https://www.gamedeveloper.com/business/on-procedural-death-labyrinths
+
 [9] Game Informer, “All the Winners at The Game Awards 2020,” Dec. 10, 2020. [Online]. Available: https://gameinformer.com/the-game-awards-2020/2020/12/10/all-the-winners-at-the-game-awards-2020
+
 [10] “Shifting Genres: Limits of Video Game Genre Taxonomy in Roguelikes,” in Proc. 20th Int. Conf. Foundations of Digital Games (FDG ‘25), ACM, May 9, 2025, Art. 35, pp. 1–10. [Online]. Available: https://doi.org/10.1145/3723498.3723721
+
 [11] J. Arthimalla, “Rescripting of the Genre Through Greek Mythology in Hades,” Games and Culture, vol. 19, no. 4, 2024. [Online]. Available: https://doi.org/10.1177/15554120231170140
+
 [12] N. Shaker, J. Togelius, and M. J. Nelson, Procedural Content Generation in Games. Springer, 2016. [Online]. Available: https://pcgbook.com/
+
 [13] J. Juul, The Art of Failure: An Essay on the Pain of Playing Video Games. MIT Press, 2013. [Online]. Available: https://jesperjuul.net/artoffailure/about.html
+
 [14] J. Juul, “Fear of Failing? The Many Meanings of Difficulty in Video Games,” in The Video Game Theory Reader 2, M. J. P. Wolf and B. Perron, Eds. Routledge, 2009, pp. 237–252. [Online]. Available: https://jesperjuul.net/text/fearoffailing/
+
 [15] G. Smith, “Understanding Procedural Content Generation: A Design-Centric Analysis of the Role of PCG in Games,” in Proc. CHI ‘14, ACM, 2014. [Online]. Available: https://www.cas.mcmaster.ca/~carette/CAS761/Understanding%20PCG-A%20Design%20Centric%20Analysis.pdf 
+
 [16] R. M. Ryan, C. S. Rigby, and A. Przybylski, “The Motivational Pull of Video Games: A Self-Determination Theory Approach,” Motivation and Emotion, vol. 30, no. 4, pp. 347–363, Dec. 2006. [Online]. Available: https://doi.org/10.1007/s11031-006-9051-8 
+
 [17] R. Koster, A Theory of Fun for Game Design, 2nd ed. O’Reilly Media, 2013.
+
 [18] K.Salen and E. Zimmerman, Rules of Play:Game Design Fundamentals.Cambridge, MA, USA:MIT Press, 2003.
+
 [19] Mega Crit, “Slay the Spire,” Press Kit. Accessed: Oct. 30, 2026. [Online]. Available: https://www.megacrit.com/press-kits/slay-the-spire/
+
 [20] Rio Grande Games, “Dominion 1st Edition.” [Online]. Available:[https://www.riograndegames.com/games/dominion1stedition/](https://www.riograndegames.com/games/dominion1stedition/?utm_source=chatgpt.com). [Accessed: Oct. 30, 2026].
+
 [21] N. Budijono, P. Goldman, J. Maloney, J. B. Mueller, P. Walker, J. Ladwig, and R. G. Freedman, “Ludus: An optimization framework to balance auto battler cards,” Proceedings of the AAAI Conference on Artificial Intelligence, vol. 36, no. 11, pp. 12727–12734, 2022, doi:[10.1609/aaai.v36i11.21550](https://doi.org/10.1609/aaai.v36i11.21550).
+
 [22] J. P. Zagal, J. Rick, I Hsi, “Collaborative games: Lessons learned from board games,” Simulation and & Gaming, vol. 37, no. 1, pp. 24-40, Mar. 2006, doi: 10.1177/1046878105282279
+
 [23] C.Fernández-Vara, Introduction to Game Analysis, 3rd ed. New york, NY, USA: Routledge, 2024.
+
 [24]Balatro,"Frequently asked questions."[Online].Available:https://www.playbalatro.com/
+
 [25] G. N. Yannakakis and J. Togelius, Artificial Intelligence and Games, 2nd ed. Springer, 2025. [Online]. Available: https://gameaibook.org/
+
 [26] I. Millington, AI for Games, 3rd ed. CRC Press, 2019.
+
 [27] D. Isla, “Handling Complexity in the Halo 2 AI,” presented at the Game Developers Conference (GDC), San Francisco, CA, USA, 2005.
+
 [28] R. Hunicke, “The Case for Dynamic Difficulty Adjustment in Games,” in Proc. 2005 ACM SIGCHI Int. Conf. Advances in Computer Entertainment Technology (ACE ‘05), Valencia, Spain, 2005, pp. 429–433. [Online]. Available: https://doi.org/10.1145/1178477.1178573
+
 [29]  J. Gregory, Game Engine Architecture, 3rd ed. Boca Raton, FL, USA: CRC Press, 2018.
+
 [30] J. Hocking, Unity in Action: Multiplatform game development in C#, 3rd ed. Shelter Island, NY, USA: Manning Publications, 2022.
+
 [31] R. Nystrom, Game Programming Patterns. Genever Benning, 2014. [Online]. Available: https://gameprogrammingpatterns.com/
+
 [32] C. P. Schultz and R. Bryant, Game Testing: All in One, 3rd ed. Dulles, VA, USA: Mercury Learning and Information, 2016.
+
 [33] Mega Crit, “Slay the Spire,” Steam. Accessed: Oct. 30, 2026. [Online]. Available: https://store.steampowered.com/app/646570/Slay_the_Spire/
+
 [34] LocalThunk, “Balatro,” Steam, publisher: PlayStack. Accessed: Oct. 30, 2026. [Online]. Available: https://store.steampowered.com/app/2379780/Balatro/
+
 [35] ArtDock, “Lootbound,” Steam, publisher: Dreland Enterprises. Accessed: Oct. 30, 2026. [Online]. Available: https://store.steampowered.com/app/3091140/Lootbound/
+
 [36] C. Keith, Agile Game Development with Scrum. Upper Saddle River, NJ, USA: Addison Wesley Professional, 2010.
+
 [37] M. Seif El-Nasr, A. Drachen and A.Canossa, Game Analytics: Maximizing the Value of Player Data. London, UK: Springer, 2013.
