@@ -77,11 +77,21 @@
 ## 6. Scope Boundaries
 
 ### 6.1 Development Scope and Game Environment
+Within the defined scope, our application will be developed using Unity. The game is designed to be played offline and as a single-player experience. The initial demo will cover the core requirements of the game, with a preliminary outline of the necessary features.
+
 
 ### 6.2 Card System and Game Mechanics
+At the outset, the build will include two types of enemies and one loot room. Cards will be designed around the themes of soul, body, and mind, categorized into different types: defensive, offensive, and functional. To add further depth to the gameplay, a small tarot-inspired set will be incorporated. For the first demo, we plan to include a total of approximately 20 cards, spanning the offensive, defensive, and functional categories across the soul, body, and mind dimensions.
+
 
 ### 6.3 Interface Design and Demo Implementation
+Visual and semantic consistency will be ensured across interface and card designs. The player's experience will be a priority in the interface design, and mechanisms will be implemented to provide the player with feedback. Furthermore, the enemy system, loot rooms, interface configuration, card quantities, and the creation and functionality of the interface—along with the interconnections between these elements—will be established; the demo will be delivered in this state. One of the seven paths of sin, planned for the final game, will be fully completed and included in the demo version.
+
 
 ---
 
 ## 7. Conclusion
+This project aims to present the core mechanics of strategic card games to the user in a unique way. By placing a strong emphasis on character development, the game prioritizes delivering a tactical, strategic, and meaningful gaming experience. Designed around three fundamental pillars—spirit, body, and mind—the game’s mechanics serve as the foundation for a health-bar system rarely seen in other titles. Through this, players must strive to maintain all three distinct health bars while making decisions based on the situations they encounter. Furthermore, themes drawn from mythology, legend, and tarot cards are utilized to enhance the game's overall atmosphere.
+As part of the literature review, aspects of game design—such as player experience, game balance, mechanics, themes, and various elements—were examined. The insights gained from this process contributed to the planning of the project's development. Specifically, the aim was to ensure that the outcomes of the cards are tangibly felt by the players, and to introduce diverse experiences through a variety of thematic paths.
+The defined scope of the project includes the design of a set of cards, enemy interactions, core combat mechanics, and at least one playable path. The development process will be driven by feedback. Ensuring robustness—even in the smallest steps of the project—is a primary objective.
+In conclusion, this project will present a strategic card game characterized by original innovations, design coherence, and refined core mechanics. The system will be developed by fulfilling the defined scope, after which it will be tested and prepared for playability through an initial mini-demo.
