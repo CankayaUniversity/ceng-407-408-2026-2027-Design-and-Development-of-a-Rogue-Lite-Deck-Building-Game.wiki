@@ -92,76 +92,76 @@ In the intended full version of the game during the progression, each run player
 ## 5. User Stories
 
 ### US01 Prepare a Run
-Role: Player
-Goal: Prepare the unlocked cards and tarots.
-Benefit: Enter a run with various combinations of effects.
+Role: Player<br>
+Goal: Prepare the unlocked cards and tarots.<br>
+Benefit: Enter a run with various combinations of effects.<br>
 Priority: Must-have
 
-AC1: Before starting the run, the player can inspect locked and unlocked cards, select his own cards and tarots.
-AC2: Locked or unusable cards are rejected. Also tarots that are equipped by another character or unusable will be rejected.
+AC1: Before starting the run, the player can inspect locked and unlocked cards, select his own cards and tarots.<br>
+AC2: Locked or unusable cards are rejected. Also tarots that are equipped by another character or unusable will be rejected.<br>
 AC3: Starting the run carries the accepted arrangements into gameplay.
 
 ### US02 Protect Soul Body and Mind
-Role: Player
-Goal: Monitor the health bars and protect them to survive.
-Benefit: Work with each other instead of focusing on just one aspect.
-Priority: Must-have
+Role: Player<br>
+Goal: Monitor the health bars and protect them to survive.<br>
+Benefit: Work with each other instead of focusing on just one aspect.<br>
+Priority: Must-have<br>
 
-AC1: In combat each of the health bars should be visible and the player must distribute the damage to each of the aspects. 
-AC2: Reaching zero of one of the health bars ends the run immediately with exceptions. 
+AC1: In combat each of the health bars should be visible and the player must distribute the damage to each of the aspects. <br>
+AC2: Reaching zero of one of the health bars ends the run immediately with exceptions. <br>
 AC3: If defeat of the enemy and player zero health condition occur at same time, run is recorded as loss.
 
 
 ### US03 Manage Slots and Turn Timing
-Role: Player
-Goal: Place and remove cards and request pause if needed.
-Benefit: Play and adapt the active setup while understanding upgrade possibilities.
-Priority: Must-have
+Role: Player<br>
+Goal: Place and remove cards and request pause if needed.<br>
+Benefit: Play and adapt the active setup while understanding upgrade possibilities.<br>
+Priority: Must-have<br>
 
-AC1: Valid cards can occupy the empty slots. Invalid ownership, category or occupancy problems should be checked and rejected without duplicating or losing the card.
+AC1: Valid cards can occupy the empty slots. Invalid ownership, category or occupancy problems should be checked and rejected without duplicating or losing the card.<br>
 AC2: A pause request can prevent the next turn from starting after waiting until the current turn ends. Valid cards are playable in pause. With resume next turn and automatic progression continues.
 
 
 ### US04 Use and Recycle Utility Cards
-Role: Player
-Goal: Activate the utility cards and after that regain them through designed recycle.
-Benefit: Effect of time support and plan reusability.
-Priority: Must-have
+Role: Player<br>
+Goal: Activate the utility cards and after that regain them through designed recycle.<br>
+Benefit: Effect of time support and plan reusability.<br>
+Priority: Must-have<br>
 
-AC1: Only utility cards enter the discard pile, draw pile cycle; attack and defense cards are outside of that cycle.
-AC2: Extinction or manual removal ends the active effects of that card and sends it to the discard pile.
+AC1: Only utility cards enter the discard pile, draw pile cycle; attack and defense cards are outside of that cycle.<br>
+AC2: Extinction or manual removal ends the active effects of that card and sends it to the discard pile.<br>
 AC3: An authorized recycling action moves each card to the draw pile.
 
 
 ### US05 Navigate Through Paths
-Role: Player
-Goal: Choose one of the available rooms and reach the assigned path’s final boss.
-Benefit: Make progression choices within a compatible run
-Priority: Must-have
+Role: Player<br>
+Goal: Choose one of the available rooms and reach the assigned path’s final boss.<br>
+Benefit: Make progression choices within a compatible run<br>
+Priority: Must-have<br>
 
-AC1: The system selects a random path from the pool that has not yet been defeated.
-AC2: Choosing a path on the map determines only the next room.
+AC1: The system selects a random path from the pool that has not yet been defeated.<br>
+AC2: Choosing a path on the map determines only the next room.<br>
 AC3: Different paths on the map can be used to reach the same boss, and a room that has already been completed will not grant the same reward again.
 
 
 ### US06 Understand and Complete a Run
-Role: Player
-Goal: Understanding the process of the run and developing an appropriate strategy.
-Benefit: ease of progression by planning further experiments within the rules of the game.
-Priority: Must-have
+Role: Player<br>
+Goal: Understanding the process of the run and developing an appropriate strategy.<br>
+Benefit: ease of progression by planning further experiments within the rules of the game.<br>
+Priority: Must-have<br>
 
-AC1: If the boss is defeated before any of its three health bars reach zero, it counts as a victory. The progress made against the boss is saved.
-AC2: Returns to the beginning after an unsuccessful run.
+AC1: If the boss is defeated before any of its three health bars reach zero, it counts as a victory. The progress made against the boss is saved.<br>
+AC2: Returns to the beginning after an unsuccessful run.<br>
 AC3: Eventually, the screen shows victory or defeat.
 
 
 ### US07 Learn the Controls and Resume Progress
-Role: Player
-Goal: Understanding the basic controls and resuming the game from a saved progress point.
-Benefit: Continuing the game without repeated loss of progress.
-Priority: Must-have
+Role: Player<br>
+Goal: Understanding the basic controls and resuming the game from a saved progress point.<br>
+Benefit: Continuing the game without repeated loss of progress.<br>
+Priority: Must-have<br>
 
-AC1: The player is provided with a guide that explains card information, slot types, the three life rule and the distinction between a pause and the waiting period between rounds.
+AC1: The player is provided with a guide that explains card information, slot types, the three life rule and the distinction between a pause and the waiting period between rounds.<br>
 AC2: The player can return to the game from the point where they left off. 
 
 
