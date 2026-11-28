@@ -172,15 +172,19 @@ AC2: The player can return to the game from the point where they left off.
 ## 6. Scope Boundaries
 
 ### 6.1 Development Scope and Game Environment
-Within the defined scope, our application will be developed using Unity. The game is designed to be played offline and as a single-player experience. The initial demo will cover the core requirements of the game, with a preliminary outline of the necessary features.
+Within the defined scope, our application will be developed using Unity. The game is designed to be played offline and as a single-player experience. The demo presents a basic outline of the core features in the game.
 
 
 ### 6.2 Card System and Game Mechanics
-At the outset, the build will include two types of enemies and one loot room. Cards will be designed around the themes of soul, body, and mind, categorized into different types: defensive, offensive, and functional. To add further depth to the gameplay, a small tarot-inspired set will be incorporated. For the first demo, we plan to include a total of approximately 20 cards, spanning the offensive, defensive, and functional categories across the soul, body, and mind dimensions.
+Initially, the game will feature multiple enemies and loot rooms. Cards will be designed across three categories: defensive, offensive, and functional. Each of these cards will possess distinct attributes linked to the soul, body, and mind, and they will affect different areas. The mechanics of selecting Tarot cards will add a new dimension to the game. For the first demo, we plan to include a total of approximately 20 cards, spanning the offensive, defensive, and functional categories across the soul, body, and mind dimensions.
+
 
 
 ### 6.3 Interface Design and Demo Implementation
-Visual and semantic consistency will be ensured across interface and card designs. The player's experience will be a priority in the interface design, and mechanisms will be implemented to provide the player with feedback. Furthermore, the enemy system, loot rooms, interface configuration, card quantities, and the creation and functionality of the interface—along with the interconnections between these elements—will be established; the demo will be delivered in this state. One of the seven paths of sin, planned for the final game, will be fully completed and included in the demo version.
+In the interface design, player experience will be the top priority. Players will have easy access to essential information, such as health bars, the placement of card slots, and the arrangement of cards in their hand. The design will maintain visual consistency and a unified sense of meaning.
+When a player takes damage, the change will be reflected in the corresponding health bar. It will be possible to distinguish between active and passive cards, and players will be able to clearly see the direct consequences of their choices.
+Our demo will showcase the core combat system, card usage, the dynamics between soul, body, and mind, the enemy system, and the tarot card selection mechanic, showing  how all these systems function in harmony. The demo will be delivered in a playable state.
+
 
 
 ---
