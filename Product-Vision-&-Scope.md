@@ -13,62 +13,157 @@
 ## 1. Overview
 
 ### 1.1 Purpose
+This document defines the vision and scope of this project. Also the features, users and expected deliverable part of the Rogue-lite Deck Building Game which developed with five members team in Unity. This document also contains content quantities and open gameplay decisions which still require team review. Most importantly, accepting criteria and intended parts of the project will be defined here.
+
 
 ### 1.2 Product Summary
+Story of the game based on a character who controls Soul, Body and Mind which are the same aspect of his presence. Each of those aspects has their own Health bars, playable cards and also deck types to control combat. The main theme of the game is working together against the enemies because of this any of the aspects' health reaches zero.
+
+Combat uses semi-real time mechanics to involve players in the game. The aim of this mechanic is providing better player experience. Also the mechanics like tarot cards and deck types are added to improve depth of the game and diversity of cards.
+
 
 ---
 
 ## 2. Product Vision
 
 ### 2.1 Vision Statement
+The vision of the project is to present enjoyable and strategically satisfactional game to the players. To achieve this three interdependent aspects of the main character works together with multiple decks and various cards. Shared resources, combining different game styles and different paths increases depth of gameplay and supports this production goal.
+
 
 ### 2.2 Problem and Opportunity
+The challenge of this design is balancing the main lose condition of the game which is one of the three aspects’ health reaches zero. Players always protect every single health bar of his characters and share the coming damage types. This problem is also the opportunity of the game. Sharing the damages characters get, distributing them equally and attacking the enemy at the same time is the main provider of the strategical game design.
+
 
 ### 2.3 Value Proposition
+For players, pre-run preparations are an important part of the game. using intended tarots and designing character builds based on enemy types provides variety across runs. The demo makes state management, clear interface progression and card designs observable. Its narrative focuses on self-exploring and wholeness.
+
 
 ---
 
 ## 3. Target Users and Context
 
 ### 3.1 Primary Users
+The primary users are players who are interested in Rogue-like or Rogue-lite deck building games. Also the strategy lovers may like the game. Run-based game loop and various enemy types, sin themed paths and variety of cards may interest players who need new experiences in every run.
+
+The game expects some from the player. Like, identify card ownerships, combining multiple combat styles, distributing the damage, active gameplay during combats, preparing deck and organizing it, controlling the shared resources properly and strategic thinking to defeat enemies and playing games to improve.
+
+
 
 ### 3.2 Secondary Participants and Stakeholders
+Players who joined in playtests use the same game interface and gameplay mechanics and provide feedback on difficulty, balancing, character contribution and gameplay experience. The supervisor and jury review the improved version of the gametest’s. Finally team members are maintaining the content and implementing the test scenarios during the development process.
+
 
 ### 3.3 Usage Environment
+The planned environment of the game is only computers not consoles. The proposed baseline is an offline single player which means one player at a time. It must support playtests and pre-determined demonstrations on the decided reference computer. Reference computer must fulfill the expected requirements like: target operating system, input system, minimum hardware requirements and unity version… Those decisions will be fixed before the delivery version.
+
+Combat data must be readable within one coherent play area. Slot areas, owned cards, health bars and enemies must be visible. Also the tarots and other mechanics should be easily accessible.
+
 
 ---
 
 ## 4. Main Features
 
 ### 4.1 Run Preparation and Tarot Equipment
+Before starting a run player can select his initial cards of his deck and also tarot cards which were unlocked before. Each character can equip most of three tarots. Some reinforcements can be bought from the pre-game section and help players in next runs.
+
 
 ### 4.2 Three Aspects and Mutual Protection
+Soul, Body and Mind are the three characters of the game. Each of them have their own separated health bars and card ownerships. Protection here means one aspect supports another. Zero health in any of the health bars leads to loss. To prevent this the player must distribute the damage equally while also attacking the enemy. The playable demo must show the useful combination and contribution from each aspect.
+
 
 ### 4.3 Shared Slots and Semi-Automatic Combat
+The three aspects share their combat slots just like their health bars. There are three combat slots in total: Attack, defense and utility. Placement checks category, playability, ownership and authorization. Turns advance automatically unless the game pause request is not sent by the player. Pause request creates a planning interval for the player.
+
 
 ### 4.4 Utility Card’s Life Cycle
+Attack and defense slot cards do not have turn limitation and work in idle with every turn but utility slot and cards only work when played and until the designed turn. utility cards which are consumed by slots first go to discard pile and then draw pile. Only after that they can be playable.
+
 
 ### 4.5 Tarot Unlocking and Persistent Progression
+Every tarot card has a special unlock condition. Unlocking and equipping are separate. Effect and influence of the tarot cards are more likely passive improvements. Task-based unlock conditions will be pre-determined by the developers but demo version will have unlocked versions to create test chances.
+
 
 ### 4.6 Path Rooms and Boss Encounters
+In the intended full version of the game during the progression, each run player faces a random selected path. After defeating, the defeated one will be removed. Each of the paths branch choices will be selected within that path and lead the player into enemy encounters, non-combat interactions and mini-bosses. At the end of each path bosses are waiting for the final fight of that run. Every boss has their own combat styles and their own mechanics. Defeating the final boss ends that run and clears that path.
+
 
 ---
 
 ## 5. User Stories
 
 ### US01 Prepare a Run
+Role: Player
+Goal: Prepare the unlocked cards and tarots.
+Benefit: Enter a run with various combinations of effects.
+Priority: Must-have
+
+AC1: Before starting the run, the player can inspect locked and unlocked cards, select his own cards and tarots.
+AC2: Locked or unusable cards are rejected. Also tarots that are equipped by another character or unusable will be rejected.
+AC3: Starting the run carries the accepted arrangements into gameplay.
 
 ### US02 Protect Soul Body and Mind
+Role: Player
+Goal: Monitor the health bars and protect them to survive.
+Benefit: Work with each other instead of focusing on just one aspect.
+Priority: Must-have
+
+AC1: In combat each of the health bars should be visible and the player must distribute the damage to each of the aspects. 
+AC2: Reaching zero of one of the health bars ends the run immediately with exceptions. 
+AC3: If defeat of the enemy and player zero health condition occur at same time, run is recorded as loss.
+
 
 ### US03 Manage Slots and Turn Timing
+Role: Player
+Goal: Place and remove cards and request pause if needed.
+Benefit: Play and adapt the active setup while understanding upgrade possibilities.
+Priority: Must-have
+
+AC1: Valid cards can occupy the empty slots. Invalid ownership, category or occupancy problems should be checked and rejected without duplicating or losing the card.
+AC2: A pause request can prevent the next turn from starting after waiting until the current turn ends. Valid cards are playable in pause. With resume next turn and automatic progression continues.
+
 
 ### US04 Use and Recycle Utility Cards
+Role: Player
+Goal: Activate the utility cards and after that regain them through designed recycle.
+Benefit: Effect of time support and plan reusability.
+Priority: Must-have
 
-### US05 Navigate Through a Sin Path
+AC1: Only utility cards enter the discard pile, draw pile cycle; attack and defense cards are outside of that cycle.
+AC2: Extinction or manual removal ends the active effects of that card and sends it to the discard pile.
+AC3: An authorized recycling action moves each card to the draw pile.
+
+
+### US05 Navigate Through Paths
+Role: Player
+Goal: Choose one of the available rooms and reach the assigned path’s final boss.
+Benefit: Make progression choices within a compatible run
+Priority: Must-have
+
+AC1: The system selects a random path from the pool that has not yet been defeated.
+AC2: Choosing a path on the map determines only the next room.
+AC3: Different paths on the map can be used to reach the same boss, and a room that has already been completed will not grant the same reward again.
+
 
 ### US06 Understand and Complete a Run
+Role: Player
+Goal: Understanding the process of the run and developing an appropriate strategy.
+Benefit: ease of progression by planning further experiments within the rules of the game.
+Priority: Must-have
+
+AC1: If the boss is defeated before any of its three health bars reach zero, it counts as a victory. The progress made against the boss is saved.
+AC2: Returns to the beginning after an unsuccessful run.
+AC3: Eventually, the screen shows victory or defeat.
+
 
 ### US07 Learn the Controls and Resume Progress
+Role: Player
+Goal: Understanding the basic controls and resuming the game from a saved progress point.
+Benefit: Continuing the game without repeated loss of progress.
+Priority: Must-have
+
+AC1: The player is provided with a guide that explains card information, slot types, the three life rule and the distinction between a pause and the waiting period between rounds.
+AC2: The player can return to the game from the point where they left off. 
+
 
 ### Use Case Diagram
 
@@ -91,7 +186,8 @@ Visual and semantic consistency will be ensured across interface and card design
 ---
 
 ## 7. Conclusion
-This project aims to present the core mechanics of strategic card games to the user in a unique way. By placing a strong emphasis on character development, the game prioritizes delivering a tactical, strategic, and meaningful gaming experience. Designed around three fundamental pillars—spirit, body, and mind—the game’s mechanics serve as the foundation for a health-bar system rarely seen in other titles. Through this, players must strive to maintain all three distinct health bars while making decisions based on the situations they encounter. Furthermore, themes drawn from mythology, legend, and tarot cards are utilized to enhance the game's overall atmosphere.
-As part of the literature review, aspects of game design—such as player experience, game balance, mechanics, themes, and various elements—were examined. The insights gained from this process contributed to the planning of the project's development. Specifically, the aim was to ensure that the outcomes of the cards are tangibly felt by the players, and to introduce diverse experiences through a variety of thematic paths.
-The defined scope of the project includes the design of a set of cards, enemy interactions, core combat mechanics, and at least one playable path. The development process will be driven by feedback. Ensuring robustness—even in the smallest steps of the project—is a primary objective.
-In conclusion, this project will present a strategic card game characterized by original innovations, design coherence, and refined core mechanics. The system will be developed by fulfilling the defined scope, after which it will be tested and prepared for playability through an initial mini-demo.
+The Project’s aim is creating a card-based strategy game with background storytelling. Story is not the main element but main inspiration for the game mechanics. Three health bars and interdependence directly connected to the main themes of the game. While doing this we aim to give the players better experience with both gameplay and story elements.
+Through the research while doing the Literature and Technology Review Document helped us to determine the scope of the project, the scope of the demo and presentation and also the game mechanics that we can use in the development process.
+After researching the defined scope of the project is a set of cards, core combat mechanics like attacking and defending, at least one path to end. Based on the game tests and player feedback, improvements are expected to be implemented.
+In conclusion, the project will provide a strategic card game based on an original idea, a design to give the player an immersive experience, and refined core mechanics. The project will be developed under the scope rules, after that a mini-demo will be prepared to get feedback and based on results changes will be implemented.
+
