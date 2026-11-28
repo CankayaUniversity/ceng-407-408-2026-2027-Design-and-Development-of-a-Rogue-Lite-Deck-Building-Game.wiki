@@ -7,6 +7,7 @@
 - [5. User Stories](#5-user-stories)
 - [6. Scope Boundaries](#6-scope-boundaries)
 - [7. Conclusion](#7-conclusion)
+- [8. References](#8-references)
 
 ---
 
