@@ -182,7 +182,9 @@ Initially, the game will feature multiple enemies and loot rooms. Cards will be 
 
 ### 6.3 Interface Design and Demo Implementation
 In the interface design, player experience will be the top priority. Players will have easy access to essential information, such as health bars, the placement of card slots, and the arrangement of cards in their hand. The design will maintain visual consistency and a unified sense of meaning.
+
 When a player takes damage, the change will be reflected in the corresponding health bar. It will be possible to distinguish between active and passive cards, and players will be able to clearly see the direct consequences of their choices.
+
 Our demo will showcase the core combat system, card usage, the dynamics between soul, body, and mind, the enemy system, and the tarot card selection mechanic, showing  how all these systems function in harmony. The demo will be delivered in a playable state.
 
 
@@ -191,6 +193,7 @@ Our demo will showcase the core combat system, card usage, the dynamics between 
 
 ## 7. Conclusion
 The Project’s aim is creating a card-based strategy game with background storytelling. Story is not the main element but main inspiration for the game mechanics. Three health bars and interdependence directly connected to the main themes of the game. While doing this we aim to give the players better experience with both gameplay and story elements.
+
 Through the research while doing the Literature and Technology Review Document helped us to determine the scope of the project, the scope of the demo and presentation and also the game mechanics that we can use in the development process.
 After researching the defined scope of the project is a set of cards, core combat mechanics like attacking and defending, at least one path to end. Based on the game tests and player feedback, improvements are expected to be implemented.
 In conclusion, the project will provide a strategic card game based on an original idea, a design to give the player an immersive experience, and refined core mechanics. The project will be developed under the scope rules, after that a mini-demo will be prepared to get feedback and based on results changes will be implemented.
