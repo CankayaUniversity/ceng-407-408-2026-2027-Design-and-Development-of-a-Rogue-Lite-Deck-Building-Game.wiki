@@ -262,17 +262,23 @@ Collectively, these examples illustrate design considerations in terms of progre
 ## 10. Synthesis and Relevance to the Proposed Project
 
 ### 10.1. Literature Findings and Project Requirements
-A literature review covering game design principles, roguelite mechanics, deck building systems, and multi character dynamics provides the foundational theoretical and practical basis for the proposed project. Insights drawn from traditional roguelite games (such as Slay the Spire [33], Balatro [34]) indicate that replayability, depth and player engagement are largely contingent upon risk reward loops and structures that facilitate meaningful decision making [18]. Additionally, the MDA(mechanics, dynamics, aesthetics) framework highlights that compelling player experiences emerge from the consistent integration of underlying rules and player behaviors [2].
-Based on these literature findings, the project requirements have been defined as follows:  The project presents a multi faceted management system built upon three interconnected entities (soul, body, mind ) which establish interdependent health pools and specialized card decks. Unlike most turn-based card games, it employs an automated mechanism where attack and defense cards are processed continuously, necessitating careful planning and the management of functional cards. Additionally, the integration of religious beliefs and superstitions directly influences the game’s structure. 
+The literature review covers the theoretical and practical foundations of our project. Drawing inspiration from games such as Balatro [34] and Slay the Spire [33], we aim to create a system that keeps the player in a state of constant decision making, encourages them to take risks and fosters a desire for repeated play. 
+
+The features in our project that encourage the player to think strategically and set it apart from most card games are as follows: the interdependence of the soul, body, and mind attributes, each featuring its own health bar and unique set of cards; the persistence of attack, defense, and utility cards within their respective active slots; and features such as tarot cards that can be equipped prior to a run.
+
 
 
 ### 10.2. Design Rationale and Research Opportunities
-Transforming traditional genres into a new structure offers unique design choices and research opportunities. While games like Slay the spire focus on a single character, turn based experience and Balatro centers on score multipliers through traditional deck manipulation, our project employs a hybrid system: the simultaneous management of multiple characters combined with slot based auto battling.
-The core design rationale is rooted in psychological and structural symbolism. By examining the protagonist through three distinct components the game mechanics reflect an internal identity crisis, where the loss of any single component leads to failure. This design creates a compelling risk reward dynamic regarding resource allocation and damage distribution. Additionally, the use of Tarot cards for persistent passive upgrades, alongside functional cards, provides an alternative to conventional deck  building mechanics. This approach offers a clear opportunity to investigate how player actions within semi automated combat structures influence cognitive load and strategic depth [18].
+We have combined certain features from Slay the Spire[33] and Balatro[34] to develop a hybrid system. This system incorporates multiple health bars that function interdependently, alongside cards placed into slots that remain active during gameplay.
+The division of our character into soul, body, and mind reflects their identity crisis and internal conflicts. This fragmentation and the way damage is distributed across these aspects creates a compelling dynamic for the player throughout the gameplay experience.
+
 
 
 ### 10.3. Implications for Implementation
-Insights drawn from existing literature directly shape the project’s structure. To manage the complexity encompassing decks for three distinct characters, a wide array of functional cards and enemy statistics themed around negative personality traits, the implementation adopts a data driven approach within the unity engine. We do not rely solely on theoretical models to maintain game balance and variety; instead, we employ Agile and Lean methodologies [36] to iteratively test card synergies, slot limitations and character resilience. By tracking which cards are selected most frequently and which health bars are depleted the fastest, we continuously update and rebalance the game throughout the development process [37].
+To manage the complexity arising from cards with diverse functions and distinct characteristics, as well as enemy statistics, we employ a data driven approach in Unity. 
+We utilize agile and lean methodology [36] to maintain game balance and variety. By tracking which cards are selected most frequently and which health bars are depleted the fastest, we continuously update and rebalance the game throughout the development process [37].
+
+
 
 
 
