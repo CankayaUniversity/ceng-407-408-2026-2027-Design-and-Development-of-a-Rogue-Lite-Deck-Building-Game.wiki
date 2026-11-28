@@ -200,3 +200,19 @@ Through the research while doing the Literature and Technology Review Document h
 After researching the defined scope of the project is a set of cards, core combat mechanics like attacking and defending, at least one path to end. Based on the game tests and player feedback, improvements are expected to be implemented.
 In conclusion, the project will provide a strategic card game based on an original idea, a design to give the player an immersive experience, and refined core mechanics. The project will be developed under the scope rules, after that a mini-demo will be prepared to get feedback and based on results changes will be implemented.
 
+---
+
+## 8. References
+
+[1] P. Sweetser and P. Wyeth, “GameFlow: A model for evaluating player enjoyment in games,” *Computers in Entertainment*, vol. 3, no. 3, p. 3, Jul. 2005, doi: 10.1145/1077246.1077253.
+
+[2] E. Adams and J. Dormans, *Game Mechanics: Advanced Game Design*. New Riders, 2012.
+
+[3] T. Fullerton, *Game Design Workshop: A Playcentric Approach to Creating Innovative Games*, 3rd ed. Boca Raton, FL, USA: CRC Press, 2014.
+
+[4] J. Hocking, *Unity in Action: Multiplatform Game Development in C#*, 3rd ed. Shelter Island, NY, USA: Manning Publications, 2022.
+
+[5] J. Nielsen, “10 Usability Heuristics for User Interface Design,” Nielsen Norman Group. [Online]. Available: https://www.nngroup.com/articles/ten-usability-heuristics/. [Accessed: Nov. 28, 2026].
+
+
+
