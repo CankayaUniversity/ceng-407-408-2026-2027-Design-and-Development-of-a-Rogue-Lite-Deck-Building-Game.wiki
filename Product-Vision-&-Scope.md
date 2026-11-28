@@ -166,6 +166,8 @@ AC2: The player can return to the game from the point where they left off.
 
 
 ### Use Case Diagram
+<img width="794" height="1073" alt="image1" src="https://github.com/user-attachments/assets/ab22afe8-4251-45ac-b71a-765909c1de1b" />
+
 
 ---
 
