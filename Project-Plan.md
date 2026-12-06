@@ -80,9 +80,11 @@ The revised Gantt Chart reflects the current project architecture, mini-demo sco
 
 ### 6.1. Visual Project Schedule
 
+<img width="3516" height="3438" alt="Gantt_Chart_Full" src="https://github.com/user-attachments/assets/1325b463-ba1a-445b-a958-49851086b915" />
+
 
 ### 6.2. Detailed Gantt Chart File
-
+[Corpanimente_Gantt_14_Weeks_Revised.xlsx](https://github.com/user-attachments/files/35948037/Corpanimente_Gantt_14_Weeks_Revised.xlsx)
 
 The detailed spreadsheet includes four worksheets:
 
