@@ -127,4 +127,4 @@ The project plan will be updated when task assignments, development priorities, 
 ## 10. Related Documentation
 
 - [Product Vision & Scope](Product-Vision-%26-Scope)
-- [Literature and Technology Review](Literature-and-Technology-Review)
+- [Literature and Technology Review](Literature-and--Technology-Review)
