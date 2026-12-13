@@ -1,4 +1,6 @@
-<h1 align="center">CORPANIMENTE</h1>
+<p align="center">
+  <img src="assets/corpanimente-banner.png" alt="Corpanimente" width="100%">
+</p>
 
 <h3 align="center">
 Design and Development of a Rogue-Lite Deck-Building Game
