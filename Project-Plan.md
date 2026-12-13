@@ -76,22 +76,27 @@ The project schedule consists of the following phases:
 
 ## 6. Gantt Chart
 
-The revised Gantt Chart reflects the current project architecture, mini-demo scope, development tasks, and documentation requirements.
+The revised Gantt Chart presents the project work packages, team responsibilities, and development schedule over 14 weeks.
 
 ### 6.1. Visual Project Schedule
 
-<img width="3516" height="3438" alt="Gantt_Chart_Full" src="https://github.com/user-attachments/assets/1325b463-ba1a-445b-a958-49851086b915" />
-
+![Corpanimente Gantt Chart](assets/Corpanimente_Gantt_With_Legend.png)
 
 ### 6.2. Detailed Gantt Chart File
-[Corpanimente_Gantt_14_Weeks_Revised.xlsx](https://github.com/user-attachments/files/35948037/Corpanimente_Gantt_14_Weeks_Revised.xlsx)
 
-The detailed spreadsheet includes four worksheets:
+[Download the detailed Gantt Chart (.xlsx)](assets/Corpanimente_Gantt_With_Legend.xlsx)
 
-- Gantt 14 Weeks
-- Task Details
-- Scope Review
-- Milestones
+### 6.3. Legend and Abbreviations
+
+- **TBC:** To Be Confirmed
+- **Team:** All Team Members
+- **W1-W14:** Week 1 to Week 14
+
+**Color Legend**
+
+- Teal: Documentation, Planning and Architecture
+- Blue: Development
+- Purple: Testing and Delivery
 
 ## 7. Project Milestones
 
