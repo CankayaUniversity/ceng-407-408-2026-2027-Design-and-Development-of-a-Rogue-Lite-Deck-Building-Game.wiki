@@ -76,21 +76,20 @@ The project schedule consists of the following phases:
 
 ## 6. Gantt Chart
 
-The revised Gantt Chart presents the project work packages, team responsibilities, and development schedule over 14 weeks.
+The revised Gantt Chart presents the project work packages and development schedule over 14 weeks.
 
 ### 6.1. Visual Project Schedule
 
-![Corpanimente Gantt Chart](assets/Corpanimente_Gantt_With_Legend.png)
+![Corpanimente Gantt Chart](assets/Corpanimente_Gantt_Ready.png)
 
 ### 6.2. Detailed Gantt Chart File
 
-[Download the detailed Gantt Chart (.xlsx)](assets/Corpanimente_Gantt_With_Legend.xlsx)
+[Download the detailed Gantt Chart (.xlsx)](assets/Corpanimente_Gantt_Ready.xlsx)
 
 ### 6.3. Legend and Abbreviations
 
-- **TBC:** To Be Confirmed
-- **Team:** All Team Members
-- **W1-W14:** Week 1 to Week 14
+- **W1–W14:** Project weeks 1–14
+- **No:** Task number
 
 **Color Legend**
 
