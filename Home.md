@@ -1,20 +1,31 @@
-# CORPANIMENTE
+<h1 align="center">CORPANIMENTE</h1>
 
-### Design and Development of a Rogue-Lite Deck-Building Game
+<h3 align="center">
+Design and Development of a Rogue-Lite Deck-Building Game
+</h3>
 
-**Çankaya University – Department of Computer Engineering**  
-CENG 407/408 – Senior Design Project  
-2026–2027 Academic Year
+<p align="center">
+  <strong>Çankaya University – Department of Computer Engineering</strong><br>
+  CENG 407/408 – Senior Design Project<br>
+  2026–2027 Academic Year
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white">
+</p>
 
 ---
 
-## 1. Project Overview
+## Project Overview
 
 Corpanimente is a single-player rogue-lite deck-building game developed in Unity. The game features three interconnected characters representing Soul, Body, and Mind, each with unique abilities, health systems, and cards.
 
 The project combines strategic card-based combat, character interaction, and rogue-lite progression to create an engaging gameplay experience.
 
-## 2. Project Documentation
+## Project Documentation
 
 This Wiki serves as the central documentation hub for the Corpanimente project.
 
@@ -24,14 +35,17 @@ This Wiki serves as the central documentation hub for the Corpanimente project.
 | [Product Vision & Scope](Product-Vision-%26-Scope) | Project vision, objectives, scope, and requirements. |
 | [Project Plan](Project-Plan) | Project schedule, Gantt Chart, milestones, and deliverables. |
 
-## 3. Development Technologies
+## Team Members
 
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white)
+| Team Member | GitHub Profile |
+| --- | --- |
+| Azime Düzgün | [@AzimeDuzgun](https://github.com/AzimeDuzgun) |
+| Ayşen Baştürk | [@Aysen-b](https://github.com/Aysen-b) |
+| Doğa Deniz Türker | [@dgdnz](https://github.com/dgdnz) |
+| Haktan Gür | [@haktangur](https://github.com/haktangur) |
+| Mert Emin Yıldız | [@yildizMertEmin](https://github.com/yildizMertEmin) |
 
-## 4. Project Management
+## Project Management
 
 Project development is managed through GitHub Issues, Pull Requests, ClickUp, and regular team meetings.
 
@@ -39,6 +53,3 @@ Project development is managed through GitHub Issues, Pull Requests, ClickUp, an
 - [GitHub Issues](../issues)
 - [Pull Requests](../pulls)
 
----
-
-*Corpanimente | Senior Design Project | 2026–2027*
