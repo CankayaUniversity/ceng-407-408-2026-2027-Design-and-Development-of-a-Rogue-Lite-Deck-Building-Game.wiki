@@ -2,7 +2,7 @@
 
 ### 2.1 Architecture Diagram
 
-<img width="1440" height="1356" alt="System_Architecture_Diagram_AI_taslak" src="https://github.com/user-attachments/assets/ed48e287-d53c-4fd7-a289-2c6f8abdbe71" />
+<img width="720" height="678" alt="System_Architecture_Diagram_AI_taslak" src="https://github.com/user-attachments/assets/ed48e287-d53c-4fd7-a289-2c6f8abdbe71" />
 
 ### 2.2 Layers and Dependencies
 
