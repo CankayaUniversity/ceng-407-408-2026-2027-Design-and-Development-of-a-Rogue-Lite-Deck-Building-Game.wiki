@@ -12,14 +12,7 @@ This approach ensures that game mechanics remain independent of visual component
 
 ### 2.2 Layers and Dependencies
 
-There are four layers in this project: rules, content, presentation, and application.
-
-- **Rules:** contains all game rules, such as health, cards, slots, turns, and combat.
-- **Content:** consists of Unity ScriptableObject assets, such as cards, enemies, and damage types, that designers populate via the Inspector panel.
-- **Presentation:** consists of the elements the player sees and interacts with: card visuals, slots, health bars, and screens.
-- **Application:** encompasses processes such as launching the game, loading scenes, and connecting the other layers to one another.
-
-The Rules layer cannot reference Unity. If any Unity types are used within the Rules, the code will not compile. This ensures that the Rules remain independent and can be tested without the need to open a scene. Other layers depend on the Rules layer. It does not call the user interface directly; instead, it dispatches C# events.
+There are four layers in this project; rules, content, presentation, application. First, all game rules in the rules layer. The part consisting of Unity ScriptableObject assets is the Content layer. The part consisting of elements that the player sees and interacts with is the presentation layer. Card visuals, slots, health bars, and screens all belong here. The application layer is where processes such as initiating the game, loading scenes, and connecting various other layers take place. All layers depend on the rules layer, but they cannot reference Unity. The purpose of this is to keep the rules independent, allowing them to be tested without needing to open a scene.
 
 ## 3. Module Design
 
@@ -35,11 +28,11 @@ The rules layer is divided into small modules, each with a single, specific resp
 - **Effects:** the operations performed by a card or an enemy action (such as dealing damage or healing).
 - **Session and Map:** the game session, progression between sessions, and the rooms on the map.
 
-There are a few fundamental rules. The state of combat can only be modified by the combat system itself. Every action is validated beforehand; if an action is invalid, no changes occur. This prevents cards from being accidentally lost or duplicated. The game avoids singleton structures and static states, and all randomness is derived from a single seeded source, ensuring that tests remain reproducible.
+There are a few fundamental rules. The state of combat can only be modified by the combat system itself. Every action is validated beforehand; if an action is invalid, no changes occur, this prevents cards from being accidentally lost or duplicated. The game avoids "singleton" structures or static states; all randomness is derived from a single "seed" source, ensuring that tests remain reproducible.
 
 ### 3.2 Content Layer
 
-The Content layer stores game data as ScriptableObject assets. Each card asset contains a series of effect entries; each entry defines the function of an effect, when it triggers, and its magnitude. Damage types are also defined as individual assets rather than as a static list within the code. This allows for the addition of new cards, enemies, or damage types directly through the Unity Editor, without the need to write any code. The Rules layer does not access these assets directly; instead, it reads them via interfaces (such as `ICardDefinition`). Consequently, simple mock data can be used in place of the actual assets when testing the rules.
+The Content layer stores game data as a “ScriptableObject” object. Each table object consists of a series of field entries. Each entry defines the effect of a function, the conditions under which it is triggered, and its magnitude. When new cards, enemies, or damage types are added we do not need to write any code. The rules layer reads data via interfaces (for example, `ICardDefinition`). Consequently simple, mock data can be used in place of the actual assets when testing the rules.
 
 ### 3.3 Presentation and Application Layers
 
