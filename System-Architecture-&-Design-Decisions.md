@@ -18,15 +18,7 @@ There are four layers in this project; rules, content, presentation, application
 
 ### 3.1 Rules Layer
 
-The rules layer is divided into small modules, each with a single, specific responsibility:
-
-- **Characters:** the three characters (Soul, Body, Mind), their health status, and enemies.
-- **Cards:** card definitions and the specific card instances used during a game session.
-- **Decks:** the cards currently in hand, the draw pile, and the discard pile.
-- **Slots:** designated spaces where cards are placed, serving offensive, defensive, or functional purposes.
-- **Combat:** the combat system, turn-taking mechanics, and player actions.
-- **Effects:** the operations performed by a card or an enemy action (such as dealing damage or healing).
-- **Session and Map:** the game session, progression between sessions, and the rooms on the map.
+The rules layer is divided into small modules, each with a single, specific responsibility. Characters (Spirit, Body, Mind), are responsible for their health status, and enemies. Cards define card types and the specific instances of cards used during a game session Decks consist of the cards currently in hand, the draw pile, and the discard pile. Slots are designated spaces where cards are placed, serving offensive, defensive, and functional purposes. Combat system governs turn-based operational mechanics and player actions. Effects govern the actions performed by a card or the moves made by an enemy. Session and Map: the game session, progression between sessions, and the rooms on the map.
 
 There are a few fundamental rules. The state of combat can only be modified by the combat system itself. Every action is validated beforehand; if an action is invalid, no changes occur, this prevents cards from being accidentally lost or duplicated. The game avoids "singleton" structures or static states; all randomness is derived from a single "seed" source, ensuring that tests remain reproducible.
 
