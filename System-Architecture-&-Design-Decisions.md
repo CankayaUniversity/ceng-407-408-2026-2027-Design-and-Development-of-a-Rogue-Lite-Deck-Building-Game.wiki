@@ -1,8 +1,6 @@
 ## 1. Overview
 
-The Corpanimente architecture is built to manage, organize, and simplify the complexity inherent in the game. Developed within Unity, this system addresses game rules, data, application management, and the user interface across distinct layers, thereby managing complexity and reducing dependencies between components.
-
-This approach ensures that game mechanics remain independent of visual components. Additionally, a data-driven design philosophy allows for the addition of new elements, such as enemies, cards, or features, without requiring major modifications to the underlying system. Consequently, implementing changes within the game is made significantly easier. 
+Our game consists of many different structures. Since poorly organised components, such as game rules and the user interface, increase complexity, we preferred a layered architecture to make the system more organised, simplify the development process, and prevent unnecessary complexity. 
 
 ## 2. High-Level Architecture
 
@@ -57,19 +55,19 @@ The game always features a ready-to-use initial scene, upon which other scenes a
 
 ## 5. Design Decisions
 
-Our game consists of many distinct structures. Since elements such as game rules and the user interface could potentially increase complexity if left unorganized, we have opted for a layered architecture to streamline the system, simplify the development process, and prevent unnecessary complexity.
+The project is designed to be extensible. As the development process proceeds, based on our innovative vision and player feedback, we may include additional elements such as new cards, enemies, or different themes in the game. To incorporate these additions into an existing and functioning environment without having to make major changes, we use a data-driven design approach. 
 
-The project is designed to be extensible; as we continue development, we may introduce new elements, such as additional cards, enemies, or other content, based on our own creative vision and player expectations. To incorporate these additions without requiring major overhauls to the existing, functional system, we are employing a data-driven design approach. 
-Our modular architecture allows team members to work on separate components independently. This structure simplifies bug detection and makes the system easier to extend.
-By utilizing an offline, single player architecture, we eliminate the need for network communication, server management, and coordination between players, thereby significantly reducing the technical complexity of the project.
+Our modular architecture allows team members to work on different components independently. This structure eases bug detection and increases the extensibility of the system.By using an offline and single player architecture, we eliminate the need for network communication, server management, and coordination between players, thus significantly decreasing the technical complexity of the project.
 
 ## 6. Risks and Open Points
 
-The different game mechanics within Corpanimente may introduce certain risks. Key challenges include balancing the distinct health bars for soul, body, and mind, calibrating enemy health indicators, and ensuring that all these elements work together to maintain a balanced power dynamic. To reduce these risks, regular playtesting will be conducted, with findings used to inform subsequent adjustments.
+Primary challenges include balancing health bars for soul, body, and mind, adjusting health indicators of enemies, and ensuring all these components work together to provide a balanced power dynamic. For the purpose of reducing these risks, regular playtesting will be carried out, and in line with the findings, necessary adjustments will be implemented.
 
-Another important risk involves potential integration issues between features developed independently by different team members. To prevent this, the team will rely on consistent communication and regular testing.
+May include integration problems that may arise between features developed independently by different team members. To prevent these issues, consistent communication within the team will be maintained, and regular testing of the game will be executed.
 
-Any power imbalances, which could arise from card attack and defense values, enemy difficulty levels, the passive effects of tarot cards, or combinations of cards played together, can be addressed based on test result. The game’s modular architecture is designed to simplify these changes throughout the development process.     
+Power imbalances that may arise from card attack and defence values, enemy difficulty levels, the passive effects of tarot cards, or combinations of cards played together can be addressed according to the test results. The modular architecture of the game is designed to make these changes easier to implement throughout the development process if such problems arise.  
+
+    
 
 
 
