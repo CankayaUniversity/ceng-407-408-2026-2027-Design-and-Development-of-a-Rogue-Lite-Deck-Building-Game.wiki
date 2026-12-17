@@ -28,9 +28,7 @@ The Content layer stores game data as a “ScriptableObject” object. Each tabl
 
 ### 3.3 Presentation and Application Layers
 
-We use uGUI for cards, slots, and the HUD, while employing sprites for characters, enemies, and backgrounds in the presentation layer. Cards are moved via a drag-and-drop mechanism. When a player drops a card into a slot, the presentation layer merely sends a request to the combat system; it does not make any decisions itself, it simply displays the outcome. A turn counter within this layer tracks real-time progress and notifies the combat system when a turn has ended.
-
-The application layer initializes the game, instantiates objects, and renders them to the screen. It also handles scene loading and provides the interface for saving the game.
+While using uGUI for cards, slots, and the HUD, we utilize sprites in the presentation layer for characters, enemies, and backgrounds. When a player drops a card into a slot, the presentation layer merely sends a request to the combat system; it does not make any decisions itself, it simply displays the outcome.A turn counter tracks real-time progress within a session by notifying the combat system that a turn has ended. The application layer is responsible for launching the game, creating object instances, rendering them on screen, managing scene loading processes, and providing an interface for saving the game.
 
 ## 4. Key Flows
 
