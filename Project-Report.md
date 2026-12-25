@@ -242,7 +242,7 @@ The rest of this report is organized as follows. Section 2 presents the project 
 
 The project work plan covers the 14 weeks of the fall semester, from 28 September 2026 to 3 January 2027. The work is divided into 26 work packages. Figure 1 shows the planned weeks of each package in three groups: documentation and design, development, and testing and delivery.
 
-GÖRSEL 1: bu satırı sil, Figure_1_gantt.png dosyasını buraya sürükle
+<img width="2200" height="1672" alt="Figure_1_gantt" src="https://github.com/user-attachments/assets/674a6f1e-0552-4ce3-aabd-905f1c0d2e0f" />
 
 *Figure 1. Gantt chart of the project work plan.*
 
@@ -817,7 +817,7 @@ Table 3 summarizes the boundaries described above.
 
 Figure 2 shows the use case model of the game. The only actor is the player. The use cases are grouped into four parts: pre-run preparation, the combat phase, the outcome of the run, and system functions such as reading the guide and saving the game. Include relations show steps that always happen, for example assigning a random path when a route is selected. Extend relations show steps that depend on a condition, for example equipping a tarot only if it has been unlocked.
 
-GÖRSEL 2: bu satırı sil, Figure_2_use_case.png dosyasını buraya sürükle
+<img width="2382" height="3219" alt="Figure_2_use_case" src="https://github.com/user-attachments/assets/04b9ee49-f8db-4814-b73d-8cb38d38f09e" />
 
 *Figure 2. Use case model of the game.*
 
@@ -843,7 +843,7 @@ Our game consists of many different structures. Since poorly organised component
 
 Figure 3 shows the layers of the system and the connections between them.
 
-GÖRSEL 3: bu satırı sil, Figure_3_architecture.png dosyasını buraya sürükle
+<img width="1440" height="1356" alt="Figure_3_architecture" src="https://github.com/user-attachments/assets/98e5dae3-2577-4d23-a6fe-6bddc218f9a0" />
 
 *Figure 3. High-level architecture of the game.*
 
@@ -890,7 +890,7 @@ When a turn ends, the combat system resolves the turn in the following order:
 
 Figure 4 shows the same order as an activity diagram, including the pause request.
 
-GÖRSEL 4: bu satırı sil, Figure_4_combat_turn.png dosyasını buraya sürükle
+<img width="1947" height="1640" alt="Figure_4_combat_turn" src="https://github.com/user-attachments/assets/2e455089-51df-424e-a458-1cc5331e9e3b" />
 
 *Figure 4. Activity diagram of the combat turn.*
 
@@ -900,7 +900,7 @@ The game always features a ready-to-use initial scene, upon which other scenes a
 
 Figure 5 shows the planned game loop of the full version, from the preparation to the end of a run.
 
-GÖRSEL 5: bu satırı sil, Figure_5_game_loop.png dosyasını buraya sürükle
+<img width="2503" height="2525" alt="Figure_5_game_loop" src="https://github.com/user-attachments/assets/49539fbd-493a-4057-9202-ae3d5c744bc8" />
 
 *Figure 5. Activity diagram of the game loop.*
 
