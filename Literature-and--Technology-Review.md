@@ -317,7 +317,7 @@ We utilize agile and lean methodology [36] to maintain game balance and variety.
 
 [19] Mega Crit, “Slay the Spire,” Press Kit. Accessed: Oct. 30, 2026. [Online]. Available: https://www.megacrit.com/press-kits/slay-the-spire/
 
-[20] Rio Grande Games, “Dominion 1st Edition.” [Online]. Available:[https://www.riograndegames.com/games/dominion1stedition/](https://www.riograndegames.com/games/dominion1stedition/?utm_source=chatgpt.com). [Accessed: Oct. 30, 2026].
+[20] Rio Grande Games, “Dominion 1st Edition.” [Online]. Available:[https://www.riograndegames.com/games/dominion1stedition/](https://www.riograndegames.com/games/dominion1stedition/). [Accessed: Oct. 30, 2026].
 
 [21] N. Budijono, P. Goldman, J. Maloney, J. B. Mueller, P. Walker, J. Ladwig, and R. G. Freedman, “Ludus: An optimization framework to balance auto battler cards,” Proceedings of the AAAI Conference on Artificial Intelligence, vol. 36, no. 11, pp. 12727–12734, 2022, doi:[10.1609/aaai.v36i11.21550](https://doi.org/10.1609/aaai.v36i11.21550).
 

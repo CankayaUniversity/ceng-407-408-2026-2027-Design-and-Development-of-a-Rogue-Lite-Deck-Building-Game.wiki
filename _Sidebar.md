@@ -9,6 +9,8 @@
 - [Literature and Technology Review](Literature-and--Technology-Review)
 - [Product Vision & Scope](Product-Vision-%26-Scope)
 - [Project Plan](Project-Plan)
+- [System Architecture & Design Decisions](System-Architecture-%26-Design-Decisions)
+- [Project Report](Project-Report)
 - [Project Report Appendix](Project-Report-Appendix)
 
 ### Project Management
@@ -20,6 +22,7 @@
 ### About
 
 - [Project Overview](Home#project-overview)
+- [Project Advisor](Home#project-advisor)
 - [Team Members](Home#team-members)
 
 ---
