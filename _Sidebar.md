@@ -26,6 +26,19 @@
 - [Team Members](Home#team-members)
 
 ---
-**CENG 407/408**
 
+**Project Advisor**  
+Murat Saran
+
+**Team Members**
+
+- [Azime Düzgün](https://github.com/AzimeDuzgun)
+- [Ayşen Baştürk](https://github.com/Aysen-b)
+- [Doğa Deniz Türker](https://github.com/dgdnz)
+- [Haktan Gür](https://github.com/haktangur)
+- [Mert Emin Yıldız](https://github.com/yildizMertEmin)
+
+---
+
+**CENG 407/408**  
 2026–2027
