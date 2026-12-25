@@ -36,6 +36,7 @@ This Wiki serves as the central documentation hub for the Corpanimente project.
 | [Literature and Technology Review](Literature-and--Technology-Review) | Background research, related games, and technology analysis. |
 | [Product Vision & Scope](Product-Vision-%26-Scope) | Project vision, objectives, scope, and requirements. |
 | [Project Plan](Project-Plan) | Project schedule, Gantt Chart, milestones, and deliverables. |
+| [Project Report Appendix](Project-Report-Appendix) | Engineering foundations, project constraints, and individual team contributions. |
 
 ## Team Members
 
