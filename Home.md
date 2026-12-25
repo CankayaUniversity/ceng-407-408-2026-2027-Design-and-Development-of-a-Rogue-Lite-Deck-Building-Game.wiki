@@ -42,7 +42,7 @@ This Wiki serves as the central documentation hub for the Corpanimente project.
 
 ## Project Advisor
 
-**Murat Saran**
+**[Murat Saran](https://github.com/msaran1923)**
 
 ## Team Members
 
